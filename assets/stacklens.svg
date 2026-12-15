@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="230" viewBox="0 0 530 230"><clipPath id="frame"><rect width="530" height="230" rx="20"/></clipPath><g clip-path="url(#frame)" font-family="Arial,sans-serif" fill="white"><rect width="100%" height="100%" fill="#10172e"/><text x="29" y="42" font-family="monospace" font-size="16" letter-spacing="2" fill="#6df4d3">01 / RETRIEVAL</text>
+<text x="27" y="103" font-size="40" font-weight="bold">StackLens AI</text>
+<text x="29" y="147" fill="#c2cce8" font-size="20">Search Stack Overflow answers</text>
+<text x="29" y="202" fill="#6df4d3" font-size="17" font-family="monospace">TF-IDF  /  BM25  /  Word2Vec</text>
+<g stroke="#6df4d3" fill="none" stroke-width="3"><circle cx="449" cy="76" r="51" opacity=".22"/><circle cx="442" cy="69" r="22"/><path d="M456 85l19 19M429 65h25m-25 8h17"/></g></g></svg>
