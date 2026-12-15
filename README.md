@@ -45,6 +45,43 @@ I’m working through **LangChain v1** with two questions in mind.
 
 Next, I’m exploring **LangGraph** for stateful workflows, **MCP** for tool integration and **RAG evaluation** for checking whether retrieved sources support an answer.
 
+<details>
+<summary><strong>🗺️ My full AI engineering roadmap · foundations to production</strong></summary>
+
+This is my study plan. It includes topics I revisit, work in progress and future projects. The repositories above show what I’ve built so far.
+
+### Foundations I keep practicing
+
+| Stage | Study topics | Practical goal |
+| --- | --- | --- |
+| 01 · Math | Linear algebra, calculus, optimization, probability and statistics | Derive a gradient and explain uncertainty in an experiment. |
+| 02 · Data | Python, virtual environments, SQL, NumPy, pandas, Matplotlib, Seaborn, Git and GitHub | Turn raw data into a reproducible analysis. |
+| 03 · Machine learning | scikit-learn, regression, classification, SVMs, decision trees, random forests, XGBoost, feature engineering, cross-validation, leakage, tuning and explainability | Compare models on held-out data and explain their errors. |
+| 04 · Deep learning | PyTorch, backpropagation, CNNs, OpenCV, RNNs, LSTM, BiLSTM, GRU, BPTT, encoder–decoder models and attention | Trace how an input becomes a prediction. |
+| 05 · Language models | Transformers, BERT, GPT, Hugging Face, Sentence Transformers, Ollama, Gradio and Streamlit | Compare pretrained models on the same examples. |
+
+### Generative AI and agents
+
+| Stage | Study topics | Practical goal |
+| --- | --- | --- |
+| 06 · LLM applications | Prompt design, OpenAI and Gemini APIs, LangChain, Pydantic, structured outputs, tool calling and middleware | Validate a model response before a tool acts on it. |
+| 07 · Retrieval | Embeddings, vector databases, ChromaDB, advanced RAG, hybrid search, reranking and vectorless retrieval | Test whether each cited passage supports the answer. |
+| 08 · Agent workflows | LangGraph, state, checkpoints, human review, CrewAI, multi-agent systems, Deep Agents and MCP | Resume a paused workflow without repeating a completed action. |
+| 09 · Evaluation and adaptation | LLM evaluation, guardrails, fine-tuning and LoRA | Compare prompting, retrieval and fine-tuning against a fixed test set. |
+
+### Production engineering and system design
+
+| Stage | Study topics | Practical goal |
+| --- | --- | --- |
+| 10 · Serving | Linux, advanced FastAPI, Docker, Compose, Redis, caching and ONNX Runtime | Package an inference API and measure latency under load. |
+| 11 · Model routing | LiteLLM, gateways, provider fallbacks, load balancing, cost tracking and observability | Simulate an outage and trace the fallback request. |
+| 12 · MLOps | MLflow, automated tests, GitHub Actions, CI/CD, monitoring and model versioning | Reproduce a run and roll back a regression. |
+| 13 · Cloud and AI system design | AWS, SageMaker, Azure, cloud GenAI services and end-to-end deployment | Design and deploy a service with explicit quality, latency and budget targets. |
+
+**Optional extensions** · PySpark for distributed data processing and Kubernetes for container orchestration.
+
+</details>
+
 ## 🛠️ Skills and tools
 
 | Area | Tools and techniques |
