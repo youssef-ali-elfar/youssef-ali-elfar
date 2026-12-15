@@ -3,10 +3,12 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/youssef-elfar/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:elfaryoussef915@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://bsky.app/profile/youssef38.bsky.social">Bluesky</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar?tab=repositories">All repositories ↗</a></strong>
+  <strong><a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#demo">Interactive demo</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/youssef-elfar/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:elfaryoussef915@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://bsky.app/profile/youssef38.bsky.social">Bluesky</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar?tab=repositories">All repositories ↗</a></strong>
 </p>
 
 Hi, I’m **Youssef**. I study Computer Science and Artificial Intelligence at Pharos University in Alexandria. I build search tools and AI agents, and I’m interested in how we test the answers they give us.
+
+**20 public repositories** · [6 selected projects](https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#work) · [GitHub activity](https://github.com/youssef-ali-elfar#year-list-container)
 
 ## Selected work
 
@@ -15,17 +17,27 @@ Hi, I’m **Youssef**. I study Computer Science and Artificial Intelligence at P
   <a href="https://github.com/youssef-ali-elfar/YA-DOK"><img width="49%" src="./assets/medtwin.svg" alt="MedTwin AI · Clinical simulation"></a>
 </p>
 
-**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation)** · My team compared eight search methods on 200 questions. The expanded index returned a shared tag for 185 of them. That still leaves a harder question. If you ask how to keep every customer in a table, does the answer explain a left join or just mention `merge`?
+**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant)** · I worked on tag prediction, retrieval and the web app. Our team compared eight methods on 200 questions. The expanded index found a shared tag for **185 of 200** queries. Hybrid ranked the first match highest on average (**0.822 MRR**). A tag match alone cannot verify an answer.
 
-**[MedTwin AI](https://github.com/youssef-ali-elfar/YA-DOK)** · I work on the backend for a virtual patient simulator. One challenge is keeping each practice session tied to the same case version, even when an instructor edits the case.
+[Explore the results interactively ↗](https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#demo) · [See the evaluation protocol](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation)
 
-## AI agents
+<details>
+<summary>See how StackLens extracts API names from code</summary>
 
-| From one tool to a research workflow | What to look for |
+![Three examples of API term extraction from Python, Java and JavaScript](./assets/api-demo.svg)
+
+These are outputs from [requirements() in smart_rerank.py](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant/blob/main/smart_rerank.py). The function recognizes identifiers but can also pick up a file extension like `csv`. This is one reason to evaluate the ranked answers separately.
+
+</details>
+
+**[MedTwin AI](https://github.com/youssef-ali-elfar/YA-DOK)** · I work on the Python and FastAPI backend for a virtual patient simulator. Each practice session stays tied to one case version, so an instructor’s edits don’t change a student’s case mid-interview.
+
+| More projects | What to explore |
 | --- | --- |
-| **01** &nbsp; [Calculator Router](https://github.com/youssef-ali-elfar/AI-Tools-Agent) | How a model turns “multiply five by five, add twenty, then divide by five” into ordered function calls. |
-| **02** &nbsp; [Agentic AI Assistant](https://github.com/youssef-ali-elfar/Single-AI-Agent-System-using-LangChain) | How one agent chooses between web search and weather tools and streams results to a CLI or Streamlit. |
-| **03** &nbsp; [Research agents](https://github.com/youssef-ali-elfar/Multi-Agent-Research-System) | How separate agents divide research, writing and review. |
+| [Research agents](https://github.com/youssef-ali-elfar/Multi-Agent-Research-System) | Divide research, drafting and review among LangChain agents. |
+| [Agentic assistant](https://github.com/youssef-ali-elfar/Single-AI-Agent-System-using-LangChain) | Stream web search and weather results in a CLI or Streamlit. |
+| [Calculator router](https://github.com/youssef-ali-elfar/AI-Tools-Agent) | Turn a natural language calculation into ordered tool calls. |
+| [Face mask detection](https://github.com/youssef-ali-elfar/Face-Mask-Detection) | Train a CNN to distinguish faces with and without masks. |
 
 ## On my desk
 
@@ -53,7 +65,6 @@ I’m exploring **LangChain v1** middleware and **Pydantic** structured outputs.
 
 - [Hugging Face Tasks](https://github.com/youssef-ali-elfar/huggingface-tasks-portfolio) — Run pretrained models on text, images and audio, then try the Gradio demos.
 - [NLP Fundamentals](https://github.com/youssef-ali-elfar/NLP-Fundamentals) — Follow a sentence from tokenization to vector representation and cosine similarity.
-- [Face Mask Detection](https://github.com/youssef-ali-elfar/Face-Mask-Detection) — Train a CNN to classify faces with and without masks.
 - **Brain Tumor Detection** — An MRI classification experiment using wavelet features and an SVM.
 - **AI Football Dashboard** — An n8n workflow that turns match data into scheduled Telegram updates using Gemini and HTML rendering.
 - **Resume Classification** — A text classification pipeline using TF-IDF and logistic regression.
@@ -61,7 +72,7 @@ I’m exploring **LangChain v1** middleware and **Pydantic** structured outputs.
 </details>
 
 <details>
-<summary><strong>🗺️ My full AI engineering roadmap · foundations to production</strong></summary>
+<summary><strong>Study plan · 13 stages</strong></summary>
 
 This is my study plan. It includes topics I revisit, work in progress and future projects. The repositories above show what I’ve built so far.
 
