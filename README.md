@@ -1,34 +1,25 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Youssef El Far · AI and Data Science Engineer · Alexandria, Egypt · NLP, Retrieval and AI Agents">
+  <img src="./assets/alexandria.svg" width="100%" alt="Youssef El Far · AI and Data Science Engineer · Alexandria, Egypt · NLP, Retrieval and AI Agents">
 </p>
 
 <p align="center">
   <strong><a href="https://www.linkedin.com/in/youssef-elfar/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:elfaryoussef915@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://bsky.app/profile/youssef38.bsky.social">Bluesky</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar?tab=repositories">All repositories ↗</a></strong>
 </p>
 
-## Hey, I’m Youssef 👋
+Hi, I’m **Youssef**. I study Computer Science and Artificial Intelligence at Pharos University in Alexandria. I build search tools and AI agents, and I’m interested in how we test the answers they give us.
 
-I build tools that help people search technical answers, practice clinical interviews and automate research. I’m a final-year Computer Science and Artificial Intelligence student at **Pharos University in Alexandria, Egypt**.
+## Selected work
 
-I’m especially interested in what happens when a model gets *part* of a task right. A search engine can find five Python answers and still miss the one line of code you need.
+<p align="center">
+  <a href="https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant"><img width="49%" src="./assets/stacklens.svg" alt="StackLens AI · Stack Overflow search"></a>
+  <a href="https://github.com/youssef-ali-elfar/YA-DOK"><img width="49%" src="./assets/medtwin.svg" alt="MedTwin AI · Clinical simulation"></a>
+</p>
 
-## 🔎 Featured work
+**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation)** · My team compared eight search methods on 200 questions. The expanded index returned a shared tag for 185 of them. That still leaves a harder question. If you ask how to keep every customer in a table, does the answer explain a left join or just mention `merge`?
 
-### [StackLens AI ↗](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant) &nbsp; · &nbsp; Search and evaluation
+**[MedTwin AI](https://github.com/youssef-ali-elfar/YA-DOK)** · I work on the backend for a virtual patient simulator. One challenge is keeping each practice session tied to the same case version, even when an instructor edits the case.
 
-A developer asks how to merge two tables **without losing customers who have no orders**. Matching the word `merge` is easy. Finding an answer that explains a **left join** is the harder part.
-
-My team and I compared **eight search methods on 200 questions**. The expanded index found a shared tag in the top five for **185 of 200** queries. Hybrid search ranked the first match highest on average (**0.822 MRR**). Those scores measure topic overlap. Checking whether an answer solves the problem still takes human review.
-
-[Explore the rankings](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation) · [Read the hybrid search code](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant/blob/main/hybrid.py) · [Inspect the test results](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant/blob/main/results/test.csv)
-
-### [MedTwin AI ↗](https://github.com/youssef-ali-elfar/YA-DOK) &nbsp; · &nbsp; Clinical simulation
-
-A practice environment for medical students to interview virtual patients. I work on the Python and FastAPI backend, including how a simulated patient responds to questions and how a session stays tied to one case version.
-
-### [Multi-Agent Research System ↗](https://github.com/youssef-ali-elfar/Multi-Agent-Research-System) &nbsp; · &nbsp; LangChain
-
-A research workflow that gathers information, drafts a report and evaluates the draft. To see how the pieces fit together, start with the smaller examples below.
+## AI agents
 
 | From one tool to a research workflow | What to look for |
 | --- | --- |
@@ -36,14 +27,38 @@ A research workflow that gathers information, drafts a report and evaluates the 
 | **02** &nbsp; [Agentic AI Assistant](https://github.com/youssef-ali-elfar/Single-AI-Agent-System-using-LangChain) | How one agent chooses between web search and weather tools and streams results to a CLI or Streamlit. |
 | **03** &nbsp; [Research agents](https://github.com/youssef-ali-elfar/Multi-Agent-Research-System) | How separate agents divide research, writing and review. |
 
-## 🧪 What I’m learning
+## On my desk
 
-I’m working through **LangChain v1** with two questions in mind.
+I’m exploring **LangChain v1** middleware and **Pydantic** structured outputs. My current question is where to catch an invalid tool request and when to ask a person to review it.
 
-- **Structured output** — How can a Pydantic schema catch an invalid value before it reaches another tool?
-- **Middleware** — Where should an agent check a request, retry a failed call or ask for human review?
+**Daily tools** &nbsp; `Python` `SQL` `PyTorch` `scikit-learn` `LangChain` `FastAPI` `Docker`
 
-Next, I’m exploring **LangGraph** for stateful workflows, **MCP** for tool integration and **RAG evaluation** for checking whether retrieved sources support an answer.
+<details>
+<summary><strong>Skills and tools by area</strong></summary>
+
+| Area | Tools and techniques |
+| --- | --- |
+| Python and data | `Python` `SQL` `NumPy` `pandas` `Jupyter` |
+| Machine learning | `scikit-learn` `SVM` `Logistic Regression` `Multi-label classification` |
+| NLP and search | `NLTK` `Gensim` `TF-IDF` `Word2Vec` `BM25` `SQLite FTS5` `Reranking` |
+| Deep learning | `PyTorch` `TensorFlow` `OpenCV` `CNNs` `BiLSTM` `Attention` `Transformers` |
+| LLM applications | `LangChain` `Tool calling` `OpenRouter` `OpenAI API` `Gemini` `Ollama` |
+| Apps and testing | `FastAPI` `Flask` `Streamlit` `Gradio` `Pydantic` `pytest` |
+| Infrastructure | `PostgreSQL` `MySQL` `Docker` `Linux` `Git` `GitHub` `n8n` |
+
+</details>
+
+<details>
+<summary><strong>📚 More projects and study notebooks</strong></summary>
+
+- [Hugging Face Tasks](https://github.com/youssef-ali-elfar/huggingface-tasks-portfolio) — Run pretrained models on text, images and audio, then try the Gradio demos.
+- [NLP Fundamentals](https://github.com/youssef-ali-elfar/NLP-Fundamentals) — Follow a sentence from tokenization to vector representation and cosine similarity.
+- [Face Mask Detection](https://github.com/youssef-ali-elfar/Face-Mask-Detection) — Train a CNN to classify faces with and without masks.
+- **Brain Tumor Detection** — An MRI classification experiment using wavelet features and an SVM.
+- **AI Football Dashboard** — An n8n workflow that turns match data into scheduled Telegram updates using Gemini and HTML rendering.
+- **Resume Classification** — A text classification pipeline using TF-IDF and logistic regression.
+
+</details>
 
 <details>
 <summary><strong>🗺️ My full AI engineering roadmap · foundations to production</strong></summary>
@@ -79,30 +94,6 @@ This is my study plan. It includes topics I revisit, work in progress and future
 | 13 · Cloud and AI system design | AWS, SageMaker, Azure, cloud GenAI services and end-to-end deployment | Design and deploy a service with explicit quality, latency and budget targets. |
 
 **Optional extensions** · PySpark for distributed data processing and Kubernetes for container orchestration.
-
-</details>
-
-## 🛠️ Skills and tools
-
-| Area | Tools and techniques |
-| --- | --- |
-| Python and data | `Python` `SQL` `NumPy` `pandas` `Jupyter` |
-| Machine learning | `scikit-learn` `SVM` `Logistic Regression` `Multi-label classification` |
-| NLP and search | `NLTK` `Gensim` `TF-IDF` `Word2Vec` `BM25` `SQLite FTS5` `Reranking` |
-| Deep learning | `PyTorch` `TensorFlow` `OpenCV` `CNNs` `BiLSTM` `Attention` `Transformers` |
-| LLM applications | `LangChain` `Tool calling` `OpenRouter` `OpenAI API` `Gemini` `Ollama` |
-| Apps and testing | `FastAPI` `Flask` `Streamlit` `Gradio` `Pydantic` `pytest` |
-| Infrastructure | `PostgreSQL` `MySQL` `Docker` `Linux` `Git` `GitHub` `n8n` |
-
-<details>
-<summary><strong>📚 More projects and study notebooks</strong></summary>
-
-- [Hugging Face Tasks](https://github.com/youssef-ali-elfar/huggingface-tasks-portfolio) — Run pretrained models on text, images and audio, then try the Gradio demos.
-- [NLP Fundamentals](https://github.com/youssef-ali-elfar/NLP-Fundamentals) — Follow a sentence from tokenization to vector representation and cosine similarity.
-- [Face Mask Detection](https://github.com/youssef-ali-elfar/Face-Mask-Detection) — Train a CNN to classify faces with and without masks.
-- **Brain Tumor Detection** — An MRI classification experiment using wavelet features and an SVM.
-- **AI Football Dashboard** — An n8n workflow that turns match data into scheduled Telegram updates using Gemini and HTML rendering.
-- **Resume Classification** — A text classification pipeline using TF-IDF and logistic regression.
 
 </details>
 
