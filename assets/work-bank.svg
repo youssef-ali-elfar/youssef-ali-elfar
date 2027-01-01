@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="246" viewBox="0 0 600 246">
+<title>Banking Intelligence — Model fraud on synthetic data</title>
+<defs><radialGradient id="light" cx="92%" cy="14%" r="75%"><stop stop-color="#FFB86C" stop-opacity=".16"/><stop offset="1" stop-color="#FFB86C" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="246" rx="21" fill="#10162d"/><rect width="600" height="246" rx="21" fill="url(#light)"/>
+<g font-family="Arial, sans-serif" fill="#FFB86C">
+<text x="30" y="43" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="2">04  /  DATA ENGINEERING</text>
+<text x="28" y="105" font-size="40" font-weight="700" letter-spacing="-1" fill="#fafaff">Banking Intelligence</text>
+<text x="30" y="151" font-size="26" fill="#d2daef">Model fraud on synthetic data</text>
+<path d="M30 177h540" stroke="#FFB86C" opacity=".25"/>
+<text x="30" y="218" font-family="monospace" font-size="21">PySpark   ·   SQL   ·   scikit-learn</text>
+<g stroke="#FFB86C" fill="none" stroke-linejoin="round" stroke-linecap="round"><circle cx="524" cy="76" r="49" opacity=".3"/><path transform="translate(492 44)" d="M6 55h52M12 45V32m14 13V21m14 24V31m14 14V10M8 22l17-12 14 10L52 5" stroke-width="3.5"/><path d="M547 218l18-18m-17 0h17v17" stroke-width="3"/></g></g></svg>
