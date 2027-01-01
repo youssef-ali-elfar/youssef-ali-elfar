@@ -1,51 +1,45 @@
 <p align="center">
-  <a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site"><img src="./assets/alexandria.svg" width="100%" alt="Youssef El Far · AI and Data Science Engineer · Alexandria, Egypt"></a>
+  <a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site"><img src="./assets/harbour.svg" width="100%" alt="Youssef El Far · AI and Data Science Engineer · Alexandria, Egypt"></a>
 </p>
 
 <p align="center">
   <strong><a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/youssef-elfar/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:elfaryoussef915@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://bsky.app/profile/youssef38.bsky.social">Bluesky</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar?tab=repositories">Repositories</a></strong>
 </p>
 
-I’m **Youssef**, a Computer Science and Artificial Intelligence student at **Pharos University in Alexandria**. I build search tools and AI agents. Lately I’ve been working on a question that comes up when I code with agents.
+I’m **Youssef El Far**, a Computer Science and Artificial Intelligence student at **Pharos University in Alexandria**. I build tools for finding information and checking what an AI system actually did.
 
-**The tests passed, but the agent edited another file. Which test should I run first?**
-
-<a href="https://youssef-ali-elfar.github.io/suitedrift/#demo"><img src="./assets/suitedrift-handoff.svg" width="100%" alt="SuiteDrift example. Changing the price from 10 to 12 makes the previous result stale. Try test_price.py first."></a>
-
-I built **[SuiteDrift](https://github.com/youssef-ali-elfar/suitedrift)** to compare the files in a Git worktree with the last passing run. It follows imports to suggest tests for Python, JavaScript and TypeScript. I’m also experimenting with [detecting coverage drift](https://github.com/youssef-ali-elfar/suitedrift/pull/41) when a Python test still passes but stops reaching a line it used to execute.
+## Featured projects
 
 <p align="center">
-  <strong><a href="https://youssef-ali-elfar.github.io/suitedrift/#demo">Try the browser demo →</a> &nbsp; · &nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=youssef-ali-elfar.suitedrift">Install for VS Code</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar/suitedrift/blob/main/CONTRIBUTORS.md">Meet the contributors</a></strong>
+  <a href="https://github.com/youssef-ali-elfar/PALTO-AI"><img width="49%" src="./assets/work-palto.svg" alt="PALTO AI · Search drug labels with sources"></a>
+  <a href="https://github.com/youssef-ali-elfar/suitedrift"><img width="49%" src="./assets/work-suite.svg" alt="SuiteDrift · Find stale test results"></a>
 </p>
 
-## Search and simulation
+**[PALTO AI](https://github.com/youssef-ali-elfar/PALTO-AI)** · I led a five-person team building a hackathon prototype for exploring drug labels. PALTO retrieves relevant sections from openFDA and shows the source behind each match. You can [follow a question through the backend](https://github.com/youssef-ali-elfar/PALTO-AI/blob/main/backend/services/chat_service.py) to see how it handles weak evidence. The prototype is for exploration only.
+
+**[SuiteDrift](https://github.com/youssef-ali-elfar/suitedrift)** · A coding agent runs the tests, then edits another file. Does the green check still apply? I built SuiteDrift to flag stale results and suggest which tests to rerun. An [experimental Python feature](https://github.com/youssef-ali-elfar/suitedrift/pull/41) also detects when a passing test stops reaching a line it used to execute.
+
+[Try SuiteDrift in your browser](https://youssef-ali-elfar.github.io/suitedrift/#demo) · [Install for VS Code](https://marketplace.visualstudio.com/items?itemName=youssef-ali-elfar.suitedrift) · [Contributors](https://github.com/youssef-ali-elfar/suitedrift/blob/main/CONTRIBUTORS.md)
 
 <p align="center">
-  <a href="https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant"><img width="49%" src="./assets/stacklens.svg" alt="StackLens AI · Stack Overflow search"></a>
-  <a href="https://github.com/youssef-ali-elfar/YA-DOK"><img width="49%" src="./assets/medtwin.svg" alt="MedTwin AI · Clinical simulation"></a>
+  <a href="https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant"><img width="49%" src="./assets/work-stack.svg" alt="StackLens AI · Rank Stack Overflow answers"></a>
+  <a href="https://github.com/youssef-ali-elfar/banking-intelligence-system"><img width="49%" src="./assets/work-bank.svg" alt="Banking Intelligence · Model fraud on synthetic data"></a>
 </p>
 
-**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant)** · I worked on tag prediction, retrieval and the web app. Our team compared **8 search methods on 200 questions**. The expanded index found a tag match in the top five for **185 of 200** questions. Hybrid search had the highest mean reciprocal rank (**0.822**). We measured tag overlap, so a hit can still be an incorrect answer.
+**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant)** · I worked on tag prediction, retrieval and the web app. We compared eight methods on **200 questions**. The expanded index found a tag match in the top five for **185 questions**. Hybrid search ranked the first match highest on average (**0.822 MRR**). We measured shared tags, so a hit can still be an incorrect answer.
 
 [Explore the benchmark](https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#demo) · [Read the evaluation](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation)
 
-<details>
-<summary>See how StackLens extracts API names from code</summary>
+**[Banking Intelligence](https://github.com/youssef-ali-elfar/banking-intelligence-system)** · I used PySpark and SQL to analyze synthetic transactions, then compared [fraud classifiers](https://github.com/youssef-ali-elfar/banking-intelligence-system/blob/main/ai_model.py) including random forests and gradient boosting.
 
-![Three examples of API term extraction from Python, Java and JavaScript](./assets/api-demo.svg)
+<p align="center">
+  <a href="https://github.com/youssef-ali-elfar/Video-Classification-Project"><img width="49%" src="./assets/work-ucf.svg" alt="UCF101 · Recognize actions in video"></a>
+  <a href="https://github.com/youssef-ali-elfar/Folio-Mini-E-Learning-Platform"><img width="49%" src="./assets/work-folio.svg" alt="Folio · Build courses and grade quizzes"></a>
+</p>
 
-These are outputs from [requirements() in smart_rerank.py](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant/blob/main/smart_rerank.py). The function recognizes identifiers but can also pick up a file extension like `csv`. This is one reason to evaluate the ranked answers separately.
+**[UCF101](https://github.com/youssef-ali-elfar/Video-Classification-Project)** · I used InceptionV3 to extract features from video frames and [combined LSTM and GRU layers](https://github.com/youssef-ali-elfar/Video-Classification-Project/blob/main/src/model.py) to recognize actions across a sequence.
 
-</details>
-
-**[MedTwin AI](https://github.com/youssef-ali-elfar/YA-DOK)** · I work on the Python and FastAPI backend for a virtual patient simulator. Each practice session stays tied to one case version, so an instructor’s edits don’t change a student’s case mid-interview.
-
-| More projects | What to explore |
-| --- | --- |
-| [Research agents](https://github.com/youssef-ali-elfar/Multi-Agent-Research-System) | Divide research, drafting and review among LangChain agents. |
-| [Agentic assistant](https://github.com/youssef-ali-elfar/Single-AI-Agent-System-using-LangChain) | Stream web search and weather results in a CLI or Streamlit. |
-| [Calculator router](https://github.com/youssef-ali-elfar/AI-Tools-Agent) | Turn a natural language calculation into ordered tool calls. |
-| [Face mask detection](https://github.com/youssef-ali-elfar/Face-Mask-Detection) | Train a CNN to distinguish faces with and without masks. |
+**[Folio](https://github.com/youssef-ali-elfar/Folio-Mini-E-Learning-Platform)** · A Django learning platform with course publishing, quiz retakes and gradebooks. The [assessment tests](https://github.com/youssef-ali-elfar/Folio-Mini-E-Learning-Platform/blob/main/assessments/tests.py) cover grading, access rules and simultaneous submissions.
 
 ## What I’m learning
 
@@ -71,6 +65,9 @@ I’m exploring LangGraph and structured outputs with Pydantic. I’m especially
 <details>
 <summary><strong>More projects and notebooks</strong></summary>
 
+- [PALTO ingestion script](https://github.com/youssef-ali-elfar/PALTO-AI/blob/main/scripts/ingest_openfda.py) — Turn public label sections into searchable records.
+- [MedTwin AI](https://github.com/youssef-ali-elfar/YA-DOK) — Project structure and setup for a clinical simulation platform.
+- [Multi-Agent Research](https://github.com/youssef-ali-elfar/Multi-Agent-Research-System/blob/main/app.py) — Streamlit interface for research, drafting and review.
 - [Hugging Face Tasks](https://github.com/youssef-ali-elfar/huggingface-tasks-portfolio) — Run pretrained models on text, images and audio, then try the Gradio demos.
 - [NLP Fundamentals](https://github.com/youssef-ali-elfar/NLP-Fundamentals) — Follow a sentence from tokenization to vector representation and cosine similarity.
 
