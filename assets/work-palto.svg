@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="246" viewBox="0 0 600 246">
+<title>PALTO AI — Search drug labels with sources</title>
+<defs><radialGradient id="light" cx="92%" cy="14%" r="75%"><stop stop-color="#8BE9FD" stop-opacity=".16"/><stop offset="1" stop-color="#8BE9FD" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="246" rx="21" fill="#10162d"/><rect width="600" height="246" rx="21" fill="url(#light)"/>
+<g font-family="Arial, sans-serif" fill="#8BE9FD">
+<text x="30" y="43" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="2">01  /  RAG  /  TEAM LEAD</text>
+<text x="28" y="105" font-size="48" font-weight="700" letter-spacing="-1" fill="#fafaff">PALTO AI</text>
+<text x="30" y="151" font-size="26" fill="#d2daef">Search drug labels with sources</text>
+<path d="M30 177h540" stroke="#8BE9FD" opacity=".25"/>
+<text x="30" y="218" font-family="monospace" font-size="21">FastAPI   ·   ChromaDB   ·   Next.js</text>
+<g stroke="#8BE9FD" fill="none" stroke-linejoin="round" stroke-linecap="round"><circle cx="524" cy="76" r="49" opacity=".3"/><path transform="translate(492 44)" d="M6 12h32v44H6z M14 22h15m-15 9h9m-9 10h6 M51 46l12 12 M54 36a13 13 0 1 1-26 0 13 13 0 1 1 26 0" stroke-width="3.5"/><path d="M547 218l18-18m-17 0h17v17" stroke-width="3"/></g></g></svg>
