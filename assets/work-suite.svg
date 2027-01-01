@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="246" viewBox="0 0 600 246">
+<title>SuiteDrift — Find stale test results</title>
+<defs><radialGradient id="light" cx="92%" cy="14%" r="75%"><stop stop-color="#6DF4D3" stop-opacity=".16"/><stop offset="1" stop-color="#6DF4D3" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="246" rx="21" fill="#10162d"/><rect width="600" height="246" rx="21" fill="url(#light)"/>
+<g font-family="Arial, sans-serif" fill="#6DF4D3">
+<text x="30" y="43" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="2">02  /  OPEN SOURCE</text>
+<text x="28" y="105" font-size="48" font-weight="700" letter-spacing="-1" fill="#fafaff">SuiteDrift</text>
+<text x="30" y="151" font-size="26" fill="#d2daef">Find stale test results</text>
+<path d="M30 177h540" stroke="#6DF4D3" opacity=".25"/>
+<text x="30" y="218" font-family="monospace" font-size="21">Python   ·   VS Code   ·   MCP</text>
+<g stroke="#6DF4D3" fill="none" stroke-linejoin="round" stroke-linecap="round"><circle cx="524" cy="76" r="49" opacity=".3"/><path transform="translate(492 44)" d="M6 49h12C35 49 28 14 46 14h11M18 49h39 M44 7l10 7-10 7 M44 42l10 7-10 7" stroke-width="3.5"/><path d="M547 218l18-18m-17 0h17v17" stroke-width="3"/></g></g></svg>
