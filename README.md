@@ -1,25 +1,33 @@
 <p align="center">
-  <img src="./assets/alexandria.svg" width="100%" alt="Youssef El Far · AI and Data Science Engineer · Alexandria, Egypt · NLP, Retrieval and AI Agents">
+  <a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site"><img src="./assets/alexandria.svg" width="100%" alt="Youssef El Far · AI and Data Science Engineer · Alexandria, Egypt"></a>
 </p>
 
 <p align="center">
-  <strong><a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#demo">Interactive demo</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/youssef-elfar/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:elfaryoussef915@gmail.com">Email me</a> &nbsp; · &nbsp; <a href="https://bsky.app/profile/youssef38.bsky.social">Bluesky</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar?tab=repositories">All repositories ↗</a></strong>
+  <strong><a href="https://youssef-elfar-ai.verbalcoyote32.chatgpt.site">Portfolio ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/youssef-elfar/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:elfaryoussef915@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://bsky.app/profile/youssef38.bsky.social">Bluesky</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar?tab=repositories">Repositories</a></strong>
 </p>
 
-Hi, I’m **Youssef**. I study Computer Science and Artificial Intelligence at Pharos University in Alexandria. I build search tools and AI agents, and I’m interested in how we test the answers they give us.
+I’m **Youssef**, a Computer Science and Artificial Intelligence student at **Pharos University in Alexandria**. I build search tools and AI agents. Lately I’ve been working on a question that comes up when I code with agents.
 
-**20 public repositories** · [6 selected projects](https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#work) · [GitHub activity](https://github.com/youssef-ali-elfar#year-list-container)
+**The tests passed, but the agent edited another file. Which test should I run first?**
 
-## Selected work
+<a href="https://youssef-ali-elfar.github.io/suitedrift/#demo"><img src="./assets/suitedrift-handoff.svg" width="100%" alt="SuiteDrift example. Changing the price from 10 to 12 makes the previous result stale. Try test_price.py first."></a>
+
+I built **[SuiteDrift](https://github.com/youssef-ali-elfar/suitedrift)** to compare the files in a Git worktree with the last passing run. It follows imports to suggest tests for Python, JavaScript and TypeScript. I’m also experimenting with [detecting coverage drift](https://github.com/youssef-ali-elfar/suitedrift/pull/41) when a Python test still passes but stops reaching a line it used to execute.
+
+<p align="center">
+  <strong><a href="https://youssef-ali-elfar.github.io/suitedrift/#demo">Try the browser demo →</a> &nbsp; · &nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=youssef-ali-elfar.suitedrift">Install for VS Code</a> &nbsp; · &nbsp; <a href="https://github.com/youssef-ali-elfar/suitedrift/blob/main/CONTRIBUTORS.md">Meet the contributors</a></strong>
+</p>
+
+## Search and simulation
 
 <p align="center">
   <a href="https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant"><img width="49%" src="./assets/stacklens.svg" alt="StackLens AI · Stack Overflow search"></a>
   <a href="https://github.com/youssef-ali-elfar/YA-DOK"><img width="49%" src="./assets/medtwin.svg" alt="MedTwin AI · Clinical simulation"></a>
 </p>
 
-**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant)** · I worked on tag prediction, retrieval and the web app. Our team compared eight methods on 200 questions. The expanded index found a shared tag for **185 of 200** queries. Hybrid ranked the first match highest on average (**0.822 MRR**). A tag match alone cannot verify an answer.
+**[StackLens AI](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant)** · I worked on tag prediction, retrieval and the web app. Our team compared **8 search methods on 200 questions**. The expanded index found a tag match in the top five for **185 of 200** questions. Hybrid search had the highest mean reciprocal rank (**0.822**). We measured tag overlap, so a hit can still be an incorrect answer.
 
-[Explore the results interactively ↗](https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#demo) · [See the evaluation protocol](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation)
+[Explore the benchmark](https://youssef-elfar-ai.verbalcoyote32.chatgpt.site/#demo) · [Read the evaluation](https://github.com/youssef-ali-elfar/-StackLens-AI-Stack-Overflow-Tag-Answer-Assistant#evaluation)
 
 <details>
 <summary>See how StackLens extracts API names from code</summary>
@@ -39,11 +47,11 @@ These are outputs from [requirements() in smart_rerank.py](https://github.com/yo
 | [Calculator router](https://github.com/youssef-ali-elfar/AI-Tools-Agent) | Turn a natural language calculation into ordered tool calls. |
 | [Face mask detection](https://github.com/youssef-ali-elfar/Face-Mask-Detection) | Train a CNN to distinguish faces with and without masks. |
 
-## On my desk
+## What I’m learning
 
-I’m exploring **LangChain v1** middleware and **Pydantic** structured outputs. My current question is where to catch an invalid tool request and when to ask a person to review it.
+I’m exploring LangGraph and structured outputs with Pydantic. I’m especially interested in how an agent should handle an invalid tool request and when to ask a person for review.
 
-**Daily tools** &nbsp; `Python` `SQL` `PyTorch` `scikit-learn` `LangChain` `FastAPI` `Docker`
+**My toolkit** &nbsp; `Python` `SQL` `PyTorch` `scikit-learn` `LangChain` `FastAPI` `Docker`
 
 <details>
 <summary><strong>Skills and tools by area</strong></summary>
@@ -61,13 +69,10 @@ I’m exploring **LangChain v1** middleware and **Pydantic** structured outputs.
 </details>
 
 <details>
-<summary><strong>📚 More projects and study notebooks</strong></summary>
+<summary><strong>More projects and notebooks</strong></summary>
 
 - [Hugging Face Tasks](https://github.com/youssef-ali-elfar/huggingface-tasks-portfolio) — Run pretrained models on text, images and audio, then try the Gradio demos.
 - [NLP Fundamentals](https://github.com/youssef-ali-elfar/NLP-Fundamentals) — Follow a sentence from tokenization to vector representation and cosine similarity.
-- **Brain Tumor Detection** — An MRI classification experiment using wavelet features and an SVM.
-- **AI Football Dashboard** — An n8n workflow that turns match data into scheduled Telegram updates using Gemini and HTML rendering.
-- **Resume Classification** — A text classification pipeline using TF-IDF and logistic regression.
 
 </details>
 
